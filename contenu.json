@@ -1,0 +1,950 @@
+{
+ "titre": "Le hoodie à contre-fil",
+ "chapo": "Un hoodie n'est pas tissé : il est tricoté, et le sens des mailles décide s'il raccourcit ou s'élargit au lavage. Ce cours démonte le Reverse Weave de Champion (le « tissé à l'horizontale »), teste l'idée qu'il serait plus épais, et raconte comment Champion est passé de l'équipementier de la Dream Team à une marque de licences.",
+ "meta": "Cours · Matières et marques · 40 min",
+ "hook": "Ton hoodie n'est pas tissé. Et le sens des mailles n'explique pas son poids.",
+ "img": "img/",
+ "photo_une": {
+  "src": "tube-machines.jpg",
+  "cap": "Des métiers circulaires en usine : le tissu d'un sweat sort en tube, les colonnes de mailles dans la longueur. Photo : Hanne Dale / Tekstilindustrimuseet, CC BY-SA 4.0"
+ },
+ "chapitres": [
+  {
+   "titre": "Maille",
+   "accroche": "Ton hoodie n'est pas tissé. Il est tricoté, et tout le reste du cours tient dans cette différence.",
+   "versus": [
+    {
+     "src": "tisse-serge.jpg",
+     "cap": "Un tissé en sergé, vu de très près : deux familles de fils qui se croisent à angle droit. Photo : Suyash Dwivedi, CC BY-SA 4.0"
+    },
+    {
+     "src": "schema-mailles.jpg",
+     "cap": "Un tricot en dessin : des boucles enchaînées, 5 colonnes en hauteur, 4 rangs en travers. Dessin : Elkagye, domaine public"
+    }
+   ],
+   "chiffre": {
+    "v": "500 %",
+    "t": "d'étirement possible pour un tricot, selon le fil et la structure. Un tissé ne s'étire presque que sur le biais (Wikipédia)."
+   },
+   "paras": [
+    "Quand on dit « tissé », on parle d'un tissu fait de deux familles de fils qui se croisent à angle droit : la chaîne, dans la longueur, et la trame, dans la largeur. Ton jean, ta chemise Oxford, ta veste en toile sont tissés. Un hoodie, un T-shirt, une polaire sont tricotés. Dans la bouche de tout le monde les deux mots se mélangent, mais ce n'est pas du tout la même technique.",
+    "Un tricot, c'est un fil qui forme des boucles, chaque boucle passant dans la précédente. La brique de base s'appelle la maille (loop en anglais). Les mailles empilées dans la longueur du tissu forment une colonne (wale). Une rangée de mailles faite d'un seul coup par des aiguilles voisines s'appelle un rang (course). Retiens ces deux mots : colonne et rang, tout le cours repose dessus.",
+    "Conséquence pratique : un tricot s'étire dans toutes les directions, parce que les boucles se déforment et se redressent. C'est ce qui rend un sweat confortable. Deuxième conséquence : si tu coupes un tricot, il se démaille tant que le bord n'est pas surjeté. C'est pour ça que l'intérieur de tes vêtements est plein de coutures de surjet.",
+    "Un sweat est presque toujours un tricot trame circulaire : le métier tricote un tube autour d'un cylindre d'aiguilles (une aiguille égale une colonne). Le tissu sort sous forme de tube, qui est ensuite fendu ou coupé. Dans ce tube, les colonnes courent dans la longueur. Un sweat classique garde les colonnes à la verticale. Dans un Reverse Weave, on tourne le patron de 90° : les colonnes deviennent horizontales. Voilà ce que ton œil a vu : tout le « tissé à l'horizontale », c'est ça.",
+    "Un test simple pour fixer l'idée : prends un T-shirt et étire-le dans la largeur, puis dans la hauteur. Il cède dans les deux sens, et plus facilement dans la largeur, parce que les rangs se déforment davantage que les colonnes. Fais la même chose avec une chemise : elle résiste dans le sens des fils et ne cède que sur le biais. Tu viens de sentir, avec les doigts, la différence entre une maille et un croisement de fils."
+   ],
+   "tableau": {
+    "cols": [
+     "Mot",
+     "Ce que c'est"
+    ],
+    "rows": [
+     [
+      "Tissé",
+      "Fils croisés à 90°"
+     ],
+     [
+      "Tricot",
+      "Boucles enchaînées"
+     ],
+     [
+      "Colonne (wale)",
+      "Mailles empilées en hauteur"
+     ],
+     [
+      "Rang (course)",
+      "Une rangée de mailles"
+     ]
+    ]
+   },
+   "note": "Champion écrit « horizontally woven » (tissé à l'horizontale) sur ses fiches européennes : c'est un abus de langage de marque. Son propre brevet parle de colonnes et de rangs, donc de tricot.",
+   "citation": "Un sweat ne se tisse pas : il se tricote, colonne par colonne.",
+   "quiz": [
+    {
+     "q": "Un hoodie est…",
+     "options": [
+      "Tissé comme un jean",
+      "Tricoté, en boucles de fil",
+      "Feutré comme un chapeau"
+     ],
+     "bonne": 1,
+     "ok": "Un tricot : un fil qui forme des boucles enchaînées.",
+     "ko": "Non : un hoodie est tricoté. Le jean est tissé."
+    },
+    {
+     "q": "Que veut dire « wale », la colonne de mailles ?",
+     "options": [
+      "Une rangée de mailles dans la largeur",
+      "Les mailles empilées dans la longueur du tissu",
+      "Le fil de trame"
+     ],
+     "bonne": 1,
+     "ok": "La colonne (wale) monte dans la longueur. Une rangée dans l'autre sens s'appelle un rang (course).",
+     "ko": "Non : la colonne est l'empilement des mailles en hauteur. Le rang, lui, est la rangée dans la largeur."
+    }
+   ]
+  },
+  {
+   "titre": "Familles",
+   "accroche": "Jersey, interlock, côtes, French terry, molleton : cinq tricots, et l'envers du tissu te dit lequel tu portes.",
+   "versus": [
+    {
+     "src": "bouclette.jpg",
+     "cap": "Des boucles de coton non coupées (ici une serviette éponge) : le principe de l'envers d'un French terry. Photo : MatthiasKabel, CC BY-SA 3.0"
+    },
+    {
+     "src": "fleece-polaire.jpg",
+     "cap": "Une polaire en polyester : un fleece, mais pas un molleton de coton gratté. Photo : Ryj, domaine public"
+    }
+   ],
+   "chiffre": {
+    "v": "5 familles",
+    "t": "de tricots à savoir lire pour juger un sweat : jersey, interlock, côtes, French terry, molleton gratté."
+   },
+   "paras": [
+    "Le jersey simple est le tricot du T-shirt : face lisse en petites mailles en V, envers en petites bosses, fin, avec un bord qui roule. Il s'étire surtout dans la largeur. L'interlock est un double tricot qui s'imbrique : lisse des deux côtés, il ne roule pas et il est plus stable. Un blog textile lui donne 220 à 350 g/m², à prendre comme un repère, pas comme une norme.",
+    "Les côtes (rib 1x1 ou 2x2) alternent une colonne endroit et une colonne envers. Résultat : un tricot très élastique dans la largeur, qui revient en place. C'est exactement ce qu'on veut aux poignets, au bas du sweat et au col. Quand une côte est baillante, le vêtement est fatigué.",
+    "Le French terry, ou bouclette, a un endroit lisse comme un jersey et un envers fait de petites boucles de fil non coupées. Poids moyen, plutôt respirant. C'est le tissu des sweats de mi-saison : tu retournes le vêtement, tu vois des boucles régulières, tu sais.",
+    "Le molleton gratté (fleece-back) part de la même base, mais l'envers est ensuite gratté avec des brosses, jusqu'à devenir un duvet. Les fibres piègent l'air : c'est plus chaud, moins respirant, et souvent plus lourd. Ça, c'est l'intérieur d'un hoodie d'hiver classique. Un résumé d'article scientifique, non ouvert, le décrit en trois fils : un fil de face, un fil de liage, un fil à gratter.",
+    "Reste la fibre. Chez Champion Europe, les sweats lourds sont en 90 % coton et 10 % polyester, ou en 82/18, 74/26 selon les gammes. Le polyester rend le tissu plus léger et un peu moins respirant, et les marques de masse en mélangent surtout pour faire baisser le prix (avis de la presse spécialisée, pas une norme). « 100 % coton » n'est pas un label de qualité, mais c'est une information : lis la composition avant de regarder le logo."
+   ],
+   "tableau": {
+    "cols": [
+     "Tricot",
+     "Ce que tu vois à l'envers"
+    ],
+    "rows": [
+     [
+      "Jersey",
+      "Petites bosses fines"
+     ],
+     [
+      "Côtes",
+      "Colonnes alternées"
+     ],
+     [
+      "French terry",
+      "Boucles non coupées"
+     ],
+     [
+      "Molleton gratté",
+      "Duvet"
+     ],
+     [
+      "Interlock",
+      "Lisse des deux côtés"
+     ]
+    ]
+   },
+   "note": "Gear Patrol écrit que le French terry est un tricot « warp » (chaîne). Aucune autre source ne le dit, et le French terry courant est un tricot trame circulaire : c'est très probablement une erreur. Les définitions de ce chapitre viennent surtout de blogs textile, à recouper avec un manuel.",
+   "citation": "L'envers du tissu dit tout : boucles, duvet ou lisse.",
+   "quiz": [
+    {
+     "q": "Tu retournes un hoodie : l'intérieur est couvert de petites boucles régulières, non coupées. C'est…",
+     "options": [
+      "Un molleton gratté",
+      "Un French terry",
+      "Un interlock"
+     ],
+     "bonne": 1,
+     "ok": "Un French terry : ses boucles restent fermées. Si elles avaient été grattées, tu verrais du duvet.",
+     "ko": "Non : des boucles non coupées, c'est le French terry. Le molleton gratté a un duvet."
+    },
+    {
+     "q": "Quel tricot est le plus utilisé aux poignets et au bas d'un sweat ?",
+     "options": [
+      "Le jersey",
+      "Les côtes",
+      "L'interlock"
+     ],
+     "bonne": 1,
+     "ok": "Les côtes : très élastiques, elles reviennent en place.",
+     "ko": "Non : ce sont les côtes, parce qu'elles reviennent en place après étirement."
+    },
+    {
+     "q": "Vrai ou faux : « 100 % coton » garantit un sweat de bonne qualité.",
+     "options": [
+      "Vrai",
+      "Faux : c'est une information, pas une garantie"
+     ],
+     "bonne": 1,
+     "ok": "Faux. La composition dit ce qu'il y a dedans, pas comment c'est tricoté ni à quel poids.",
+     "ko": "Faux : un 100 % coton peut être léger et mal fini. Regarde aussi le poids."
+    }
+   ]
+  },
+  {
+   "titre": "Poids",
+   "accroche": "9 oz, 12 oz, 470 g/m² : tout le monde parle de poids, personne ne parle la même langue.",
+   "photo": {
+    "src": "aiguilles.jpg",
+    "cap": "Le cylindre d'aiguilles d'un métier circulaire ancien : le nombre d'aiguilles par pouce, c'est la jauge. Photo : ClemRutter, CC BY-SA 4.0"
+   },
+   "chiffre": {
+    "v": "× 33,9",
+    "t": "pour passer des onces par yard carré (oz/yd²) aux grammes par mètre carré (g/m²)."
+   },
+   "paras": [
+    "Le poids d'un tissu se mesure au mètre carré : en grammes par mètre carré (g/m²) en Europe, en onces par yard carré (oz) aux États-Unis. La conversion exacte est 1 oz/yd² = 33,906 g/m². En pratique : multiplie par 34. Un Powerblend de 9 oz fait donc environ 305 g/m², un Reverse Weave de 12 oz environ 407 g/m². Dès que tu vois « oz », sors la calculette.",
+    "Il n'existe aucune norme pour « léger », « moyen » ou « lourd ». Un imprimeur dit léger 200 à 280 g/m², moyen 280 à 350, lourd à partir de 350. Un autre place le lourd à partir de 400. Notre repère prudent, qui reste une convention commerciale : léger sous 280 g/m² (environ 8 oz), moyen de 280 à 350, lourd de 350 à 450 (10 à 13 oz), très lourd à partir de 450 (13 oz et plus). Attention : un blog d'imprimeur se trompe dans ses propres conversions, donc refais le calcul toi-même.",
+    "Ce qui fait le poids d'un tricot se joue à la machine. Le titre du fil d'abord : un fil plus gros, tricoté à la même longueur de maille, donne un tissu plus lourd, et les fils fins coûtent plus cher. La jauge ensuite, c'est-à-dire le nombre d'aiguilles du cylindre par pouce. Enfin la longueur de maille : une maille plus courte, plus serrée, donne un tissu plus dense et plus stable ; une maille plus longue donne un tube plus large et plus léger.",
+    "Le brossage ajoute du volume sans forcément ajouter de poids. Un molleton gratté paraît plus épais qu'un French terry non gratté du même grammage : on voit le duvet, on sent le matelas d'air. C'est une déduction raisonnable, aucune source ne mesure l'épaisseur en millimètres. Retiens simplement que l'épaisseur ressentie dépend de plusieurs choses, et que le g/m² est la seule mesure comparable d'une fiche à l'autre.",
+    "Un dernier piège : les fiches de revendeurs se contredisent. Un modèle annoncé « 12 oz / 340 g/m² » est incohérent, puisque 12 oz font 407 g/m². Quand deux chiffres ne collent pas, c'est que l'un des deux est faux, et ce n'est jamais celui de l'étiquette interne."
+   ],
+   "tableau": {
+    "cols": [
+     "Pièce",
+     "Poids"
+    ],
+    "rows": [
+     [
+      "Powerblend (US)",
+      "305 g/m² (9 oz)"
+     ],
+     [
+      "Reverse Weave tee, Japon",
+      "319 g/m² (9,4 oz)"
+     ],
+     [
+      "Reverse Weave UE, gamme 400",
+      "400 g/m² (11,8 oz)"
+     ],
+     [
+      "Reverse Weave US classique",
+      "407 g/m² (12 oz)"
+     ],
+     [
+      "Reverse Weave UE, 470",
+      "470 g/m² (13,9 oz)"
+     ],
+     [
+      "Time Capsule",
+      "500 g/m² (14,7 oz)"
+     ]
+    ]
+   },
+   "note": "Pas de norme officielle pour léger, moyen, lourd : nos seuils sont une synthèse prudente de fiches de marques et de blogs. Le « 12 oz » du Reverse Weave américain vient de revendeurs, pas d'une fiche de Champion que j'ai pu ouvrir.",
+   "citation": "Compare les g/m², jamais les adjectifs.",
+   "quiz": [
+    {
+     "q": "12 oz/yd², ça fait environ combien de g/m² ?",
+     "options": [
+      "400",
+      "120",
+      "800"
+     ],
+     "bonne": 0,
+     "ok": "12 × 33,9 = 407 g/m².",
+     "ko": "Non : multiplie par 33,9. 12 oz font environ 407 g/m²."
+    },
+    {
+     "q": "Avec le même fil, une maille plus courte donne un tricot…",
+     "options": [
+      "Plus lourd et plus stable",
+      "Plus léger et plus large",
+      "Au même poids"
+     ],
+     "bonne": 0,
+     "ok": "Plus dense : plus de fil au mètre carré, donc plus lourd et plus stable.",
+     "ko": "Non : une maille plus courte serre le tissu, donc plus de fil au mètre carré."
+    }
+   ]
+  },
+  {
+   "titre": "Sens",
+   "accroche": "Un tricot rétrécit surtout dans un sens : celui des colonnes. Tout le Reverse Weave est né de là.",
+   "photo": {
+    "src": "maille-pelucheuse.jpg",
+    "cap": "Un tricot en gros plan : les colonnes de mailles montent à la verticale (un pull fait main, pas un molleton). Photo : Photos Public Domain, domaine public"
+   },
+   "chiffre": {
+    "v": "90°",
+    "t": "l'angle dont on tourne le patron dans un Reverse Weave par rapport à un sweat classique."
+   },
+   "paras": [
+    "Pendant la fabrication, le tissu est étiré en longueur et réduit en largeur, par la tension des machines de finition. Cotton Incorporated, l'organisme de la filière coton américaine, l'écrit noir sur blanc. Au premier lavage sans tension, les boucles reprennent une forme plus ronde et le tissu se raccourcit. Le résultat est simple : un tricot rétrécit d'abord dans le sens des colonnes, c'est-à-dire en longueur.",
+    "Sur un sweat classique, les colonnes sont à la verticale : c'est donc la longueur du sweat qui fond. Le brevet que Champion dépose en 1938 décrit le problème dans ses propres termes : après lavage, le vêtement devient « beaucoup plus court », et la bande du bas peut remonter jusqu'aux côtes de celui qui le porte. Et avec des colonnes verticales, impossible de l'étirer vers le bas pour compenser.",
+    "Ce n'est pas un défaut de Champion, c'est une propriété du tricot. Cotton Inc écrit que les tricots, quelle que soit leur construction, rétrécissent plus facilement que les tissés. La longueur de la maille joue aussi : une maille plus courte rétrécit moins en longueur, mais davantage en largeur. Rien n'est gratuit : le retrait se déplace, il ne disparaît jamais.",
+    "Il y a un deuxième phénomène : le vrillage (spirality, torque). Les colonnes s'enroulent en spirale autour du tube, et après lavage, la couture de côté tourne vers l'avant du vêtement. Cotton Inc l'attribue surtout au fil et au métier, et précise qu'un séchage sans tension l'accentue. Des mailles plus serrées vrillent moins. Moralité : lavage froid, séchage à plat.",
+    "Garde en tête la règle d'or de ce chapitre : le sens des colonnes décide où le sweat bouge. Colonnes verticales, il raccourcit. Colonnes horizontales, il perd plutôt en largeur. Le chapitre suivant raconte comment Champion a joué avec cette règle."
+   ],
+   "tableau": {
+    "cols": [
+     "Cas",
+     "Ce qui se passe"
+    ],
+    "rows": [
+     [
+      "Colonnes verticales",
+      "Le sweat raccourcit"
+     ],
+     [
+      "Colonnes horizontales",
+      "Il perd en largeur"
+     ],
+     [
+      "Maille courte",
+      "Moins de retrait en longueur"
+     ],
+     [
+      "Séchage sans tension",
+      "Plus de vrillage"
+     ]
+    ]
+   },
+   "note": "Aucune étude indépendante comparant le retrait colonnes contre rangs d'un molleton n'a été trouvée. Textile World écrit que la coupe à 90° a « reportedly » réglé le problème : c'est la thèse de Champion, pas un test extérieur.",
+   "citation": "Un tricot rétrécit dans le sens de ses colonnes.",
+   "quiz": [
+    {
+     "q": "Un sweat classique, aux colonnes verticales, rétrécit surtout…",
+     "options": [
+      "En longueur",
+      "En largeur",
+      "Jamais"
+     ],
+     "bonne": 0,
+     "ok": "En longueur : les colonnes sont verticales, et c'est dans leur sens que le tissu se raccourcit.",
+     "ko": "Non : c'est le sens des colonnes qui raccourcit. Dans un sweat classique, c'est la longueur."
+    },
+    {
+     "q": "Le vrillage (torque), c'est…",
+     "options": [
+      "Une couture de côté qui tourne après lavage",
+      "Un défaut de teinture",
+      "Un retrait en largeur"
+     ],
+     "bonne": 0,
+     "ok": "Oui : les colonnes s'enroulent en spirale et la couture de côté se décale.",
+     "ko": "Non : le vrillage, c'est la spirale des colonnes. On le voit à une couture de côté qui tourne."
+    }
+   ]
+  },
+  {
+   "titre": "Travers",
+   "accroche": "1938 : un brevet tourne le tissu de 90 degrés pour que le sweat arrête de raccourcir.",
+   "chiffre": {
+    "v": "9 août 1938",
+    "t": "date de délivrance du brevet américain 2 126 186 : la première coupe à contre-fil de Champion."
+   },
+   "paras": [
+    "Champion le raconte lui-même : des coachs se plaignent de vêtements de sport qui rétrécissent au lavage. L'idée est de tricoter un tube dont les colonnes courent dans la longueur, puis de le couper en travers, par gabarits alternés et inversés, pour que dans le vêtement fini les colonnes courent d'un côté à l'autre. Le brevet US 2 126 186, déposé le 20 janvier 1938 par Samuel N. Friedland de Rochester, est délivré le 9 août 1938.",
+    "Pourquoi ça marche ? Avec des colonnes horizontales, la hauteur du sweat est faite par les rangs. Quand le tissu se détend au lavage, le sweat perd surtout en largeur, et le brevet de 1952 précise que le vêtement peut se réétirer facilement en longueur après lavage (c'est la formule du texte, « ready lengthwise stretching »). Le retrait n'est pas supprimé : il est déplacé là où il gêne moins.",
+    "Le dessin du brevet de 1938 montre un détail malin : les gabarits sont alternés et inversés sur le tube, et la manche d'un gabarit est prise dans la matière voisine du corps du gabarit suivant. Comme un puzzle, ça limite la chute de tissu. Si tu veux le montrer à l'écran, le document est public sous le numéro US 2126186 sur Google Patents.",
+    "Mais il se déplace aussi dans la largeur, et le brevet de 1952 le reconnaît lui-même : après beaucoup de lavages, il y a plus de retrait accumulé en largeur qu'on ne le souhaiterait. Le remède est le deuxième brevet, le US 2 613 360, déposé le 13 août 1951 par Friedland et William Feinbloom, délivré le 14 octobre 1952. Il ajoute des inserts latéraux en côtes d'environ cinq pouces (12 à 13 cm), dont les colonnes sont verticales, qui compensent le retrait en largeur. Ce sont les panneaux de côtes que tu vois sous les bras d'un Reverse Weave.",
+    "Le slogan « ne rétrécit pas » est donc du marketing. La promesse réelle, celle que Champion écrit sur ses fiches, est de réduire le rétrécissement vertical et de garder une coupe qui reste fidèle. Retiens la nuance : un Reverse Weave rétrécit encore, simplement ailleurs et moins gênant.",
+    "Une dernière précaution sur la date. Champion Europe parle de 1934 sur ses fiches, la page Champion US donne 1938 puis 1952, un autre site dit « 1934 puis breveté en 1952 ». Aucun brevet de 1934 n'a été retrouvé : c'est une date de création revendiquée par la marque. La lecture la plus solide : l'idée naît dans les années 30, le premier brevet est de 1938, le second de 1952."
+   ],
+   "etapes": [
+    {
+     "titre": "Un tube",
+     "texte": "Le métier tricote un tube dont les colonnes courent dans la longueur."
+    },
+    {
+     "titre": "La coupe en travers",
+     "texte": "On coupe le tube en travers, en gabarits alternés et inversés, ce qui limite la chute."
+    },
+    {
+     "titre": "Les colonnes à l'horizontale",
+     "texte": "Dans le vêtement, les colonnes courent d'un côté à l'autre : il raccourcit moins."
+    },
+    {
+     "titre": "Les inserts de côté",
+     "texte": "Des bandes de côtes verticales sous les bras absorbent le retrait en largeur (brevet de 1952)."
+    }
+   ],
+   "note": "Le sens exact des colonnes sur la poitrine d'un Reverse Weave est déduit des deux brevets. Aucune photo libre d'un Reverse Weave n'existe : vérifie sur la pièce, la première fois, avec une loupe.",
+   "citation": "Reverse Weave : on ne supprime pas le retrait, on le déplace.",
+   "quiz": [
+    {
+     "q": "Pourquoi les inserts latéraux en côtes ?",
+     "options": [
+      "Compenser le retrait en largeur",
+      "Rendre le tissu plus épais",
+      "Cacher une couture"
+     ],
+     "bonne": 0,
+     "ok": "Oui : une fois les colonnes à l'horizontale, c'est la largeur qui rétrécit. Les inserts, à colonnes verticales, absorbent ça.",
+     "ko": "Non : les inserts compensent le retrait en largeur. Ils n'ajoutent pas d'épaisseur."
+    },
+    {
+     "q": "Quelle date est prouvée par un brevet ?",
+     "options": [
+      "1934",
+      "1938",
+      "1969"
+     ],
+     "bonne": 1,
+     "ok": "Le 9 août 1938 (brevet US 2 126 186). 1934 est une date revendiquée par la marque, sans brevet retrouvé.",
+     "ko": "Non : seul 1938 (et 1952 pour le second brevet) est prouvé par un brevet."
+    }
+   ]
+  },
+  {
+   "titre": "Épais ?",
+   "accroche": "Ton intuition : l'horizontal est plus épais. Les sources disent non. Elles disent autre chose.",
+   "chiffre": {
+    "v": "+ 33 %",
+    "t": "d'écart de poids entre un Reverse Weave de 12 oz (407 g/m²) et un Powerblend de 9 oz (305 g/m²)."
+   },
+   "paras": [
+    "Ce que tu as remarqué est vrai : les sweats coupés en travers sont presque toujours lourds. Mais une corrélation n'est pas une cause. Les deux brevets de Champion ne parlent ni de poids ni d'épaisseur, seulement de retrait. Sur sa fiche américaine, Champion écrit « heavyweight and cut on the cross grain to reduce lengthwise shrinkage » : deux caractéristiques posées côte à côte, pas une qui explique l'autre.",
+    "Le raisonnement tient en deux lignes. Faire pivoter un morceau de tissu de 90° ne change pas son poids au mètre carré : c'est une déduction logique, aucune source ne la formule mot pour mot. Le poids se règle à la machine, avec le fil, la jauge, la longueur de maille et le brossage. Le sens, lui, se règle au patron.",
+    "Les contre-exemples sourcés le confirment. Il existe du Reverse Weave léger : un terry non gratté « lightweight » chez Champion Europe, un T-shirt Reverse Weave Japon de 9,4 oz (319 g/m²). Il existe du très lourd qui n'est pas coupé en travers : un sweat loopwheel de 14 oz (475 g/m²) chez Iron Heart. Et il existe de la coupe en travers hors Champion, chez Independent Trading, à 13,5 oz.",
+    "Pourquoi cette corrélation, alors ? Trois hypothèses, non sourcées. La coupe en travers demande plus de travail de patron et de couture, donc elle est réservée à des pièces haut de gamme, elles-mêmes en tissu lourd. Champion présente le Reverse Weave comme un sweat « heavyweight » depuis le début. Et l'écart réel avec un Powerblend n'est que d'un tiers, mais le ressenti l'amplifie : une capuche qui tient debout, un tissu qui plie moins.",
+    "Alors, que dire dans ta vidéo ? Une phrase prudente : les sweats coupés en travers sont presque toujours des tissus lourds, par choix de la marque, pas par effet du sens. Si tu veux vraiment trancher, achète deux sweats au g/m² identique, un coupé dans chaque sens, et mesure l'épaisseur au pied à coulisse. Personne ne l'a publié."
+   ],
+   "tableau": {
+    "cols": [
+     "Pièce",
+     "Poids"
+    ],
+    "rows": [
+     [
+      "Travers : Reverse Weave tee Japon",
+      "319 g/m²"
+     ],
+     [
+      "Travers : Independent Trading",
+      "458 g/m²"
+     ],
+     [
+      "Travers : Reverse Weave UE",
+      "470 g/m²"
+     ],
+     [
+      "Tubulaire : loopwheel Iron Heart",
+      "475 g/m²"
+     ]
+    ]
+   },
+   "note": "Aucune source ne mesure l'épaisseur en millimètres de sweats coupés dans un sens ou dans l'autre. La croyance vient peut-être de la formule « heavyweight horizontally woven » sur la fiche européenne de Champion. Ce chapitre est une réponse prudente, pas un test.",
+   "citation": "Le sens se règle au patron, le poids se règle à la machine.",
+   "quiz": [
+    {
+     "q": "Un T-shirt Reverse Weave de 9,4 oz existe. Qu'est-ce que ça prouve ?",
+     "options": [
+      "Que la coupe en travers peut aller avec un tissu léger",
+      "Que Champion ment sur ses poids",
+      "Que 9,4 oz est un tissu lourd"
+     ],
+     "bonne": 0,
+     "ok": "Oui : la coupe en travers et le poids sont deux choix séparés.",
+     "ko": "Non : ce T-shirt fait environ 319 g/m². C'est une coupe en travers dans un tissu moyen, donc les deux choix sont indépendants."
+    },
+    {
+     "q": "Qu'est-ce qui règle le poids d'un tricot ?",
+     "options": [
+      "Le sens de coupe du patron",
+      "Le fil, la jauge, la longueur de maille et le brossage",
+      "La couleur"
+     ],
+     "bonne": 1,
+     "ok": "Oui : tout se joue à la machine, avant la coupe.",
+     "ko": "Non : le sens de coupe est un choix de patron. Le poids se règle au fil, à la jauge, à la maille et au brossage."
+    }
+   ]
+  },
+  {
+   "titre": "Autres",
+   "accroche": "Un mètre de tissu par heure : le sweat que les Japonais refusent d'accélérer.",
+   "chiffre": {
+    "v": "1 m / h",
+    "t": "de tissu produit par un métier loopwheel, qui tourne à 24 tours par minute."
+   },
+   "paras": [
+    "Le loopwheel (tsuriami en japonais) est un métier circulaire tubulaire qui tourne à seulement 24 tours par minute. Il faut environ une heure pour tricoter un mètre de tissu, avec plus d'un millier d'aiguilles posées à la main. Le diamètre du cylindre étant fixe, chaque machine ne fait qu'une taille de tube, et le tissu n'a aucune couture de côté. Un blog de revendeur compte environ 400 machines à Wakayama, dont 200 en service. À partir des années 1950, le procédé est délaissé au profit de métiers plus rapides.",
+    "Qui en fabrique aujourd'hui ? Kanekichi Industries (Wakayama, fondé en 1920), Merz b. Schwanen en Allemagne (1911, machines relancées dès 2011), Iron Heart avec un molleton de 14 oz en coton, tricoté sur des machines anciennes de Wakayama. Le média Heddels y voit un tricot « à très faible tension » et « l'étalon-or » des tricots de coton : c'est un avis de presse, pas une mesure. L'affirmation « une des deux seules usines du monde » est une revendication de marque.",
+    "Face à ça, le Reverse Weave est du cut and sew : on coupe le tissu, on coud les côtés, avec ou sans inserts. Pas de tube sans couture, mais une construction éprouvée depuis 1938. Heddels note aussi que les coutures plates (flatlock) tiennent généralement mieux que les coutures surjetées. Regarder les coutures de côté en dit déjà beaucoup sur la construction.",
+    "Les prix racontent l'histoire. Un loopwheel de Merz b. Schwanen de 10 oz (340 g/m²) est à 165 €, un sweat zippé Iron Heart de 14 oz à 295 $, une pièce Human Made en tsuriami entre 270 et 320 $. Un Reverse Weave de 470 g/m² est à 85 € chez Champion Europe, et à 65 à 70 $ aux États-Unis. Pour un poids comparable, le loopwheel coûte donc 2 à 4 fois plus cher. Ces prix viennent d'extraits de recherche, pas de pages rouvertes.",
+    "Et la coupe en travers n'est pas un privilège de Champion. Independent Trading Company, une marque américaine de blanks, vend un « Heavyweight Cross-Grain Pullover » en 13,5 oz avec des inserts de côtes doubles. D'autres marques parlent de « construction horizontale » (Province of Canada, Standard & Strange) : ces deux-là ne sont connues que par des extraits non lus. L'idée est tombée dans le domaine commun depuis longtemps, c'est une méthode de patron."
+   ],
+   "tableau": {
+    "cols": [
+     "Pièce",
+     "Prix"
+    ],
+    "rows": [
+     [
+      "Champion Reverse Weave UE (470)",
+      "85 €"
+     ],
+     [
+      "Champion Reverse Weave US",
+      "65 à 70 $"
+     ],
+     [
+      "Merz b. Schwanen 346 (340 g/m²)",
+      "165 €"
+     ],
+     [
+      "Iron Heart zip (14 oz)",
+      "295 $"
+     ],
+     [
+      "Human Made tsuriami",
+      "270 à 320 $"
+     ]
+    ]
+   },
+   "note": "Les prix et poids de Merz, Iron Heart et Human Made viennent d'extraits de résultats de recherche, pages non rouvertes. L'orientation des colonnes d'un loopwheel est déduite de « pas de couture de côté » : aucune source ne l'écrit.",
+   "citation": "Un loopwheel coûte 2 à 4 fois plus cher qu'un Reverse Weave, pour un poids comparable.",
+   "quiz": [
+    {
+     "q": "Pourquoi un loopwheel est-il si cher ?",
+     "options": [
+      "Il se tricote très lentement, environ 1 m par heure",
+      "Il est teint à la main",
+      "Il vient forcément du Japon"
+     ],
+     "bonne": 0,
+     "ok": "Oui : 24 tours par minute et un millier d'aiguilles. Merz, en Allemagne, en fait aussi.",
+     "ko": "Non : c'est la lenteur du métier qui fait le prix. Et Merz b. Schwanen en fabrique en Allemagne."
+    },
+    {
+     "q": "Un sweat « cut and sew », c'est…",
+     "options": [
+      "Un sweat avec des coutures de côté",
+      "Un tube tricoté sans aucune couture",
+      "Un sweat sans étiquette"
+     ],
+     "bonne": 0,
+     "ok": "Oui : on coupe le tissu et on coud les pièces. Le Reverse Weave est un cut and sew.",
+     "ko": "Non : cut and sew veut dire couper puis coudre. Le tube sans couture de côté, c'est le loopwheel."
+    }
+   ]
+  },
+  {
+   "titre": "Origines",
+   "accroche": "Une usine de tricot de Rochester, des cadets, un brevet : Champion n'était pas une marque, c'était un atelier.",
+   "versus": [
+    {
+     "src": "ch-wentworth.jpg",
+     "cap": "Années 1920 : la Wentworth Military Academy (Missouri), premier client cité par Champion. Photo : Bsellers, domaine public"
+    },
+    {
+     "src": "ch-dreamteam.jpg",
+     "cap": "1992 : la Dream Team aux JO de Barcelone, habillée par Champion (David Robinson, aux lancers francs). Photo : Ken Hackman, U.S. Air Force, domaine public"
+    }
+   ],
+   "chiffre": {
+    "v": "6 mai 1919",
+    "t": "naissance de Knickerbocker Knitting Mills, à Rochester, dans l'État de New York."
+   },
+   "paras": [
+    "Champion naît le 6 mai 1919 à Rochester sous le nom Knickerbocker Knitting Mills, fondé par des membres de la famille Feinbloom. En 1922, les frères Bill et Abe Feinbloom héritent de leur père Simon, rebaptisent l'entreprise Champion Knitwear Mills et l'incorporent début 1924. Retiens le mot « knitwear » : au départ, Champion est une usine de tricot, pas une marque de mode.",
+    "Les premiers clients ne sont ni des rappeurs ni des skateurs, ce sont des cadets. Abe Feinbloom noue un partenariat avec la Wentworth Military Academy, dans le Missouri : les élèves portent des sweaters Champion, puis l'école demande des tenues de sport. Gear Patrol date cet équipement de 1926. L'université du Michigan devient ensuite le premier grand client universitaire (année non précisée). Le sport scolaire, c'est le terrain où naît le sweat à logo.",
+    "En 1938 et en 1952, les deux brevets donnent le Reverse Weave (c'est le chapitre 5). Entre-temps, Champion invente aussi la capuche, d'après sa propre histoire : un vêtement de touche pour athlètes, dans les années 1930. Une autre version, racontée par Highsnobiety, place l'origine chez les ouvriers new-yorkais. Deux récits, aucun document : la date reste invérifiable. En 1967, Champion fait aussi un maillot nylon mesh pour le football américain.",
+    "1989 : Sara Lee rachète Champion. Une source de 2006 parle de 320 millions de dollars, mais c'est la seule, et nous ne l'avons pas ouverte : prends ce chiffre avec des pincettes. Sous Sara Lee, Champion devient l'habilleur du sport américain : la Dream Team de basket aux Jeux de Barcelone en 1992, l'équipe féminine en 1996 pour le lancement de la WNBA, la NBA pendant les années 90. Champion dit lui-même que la victoire de 1992 a installé sa réputation « authentique » en Europe.",
+    "Au passage, repère la taille de départ. En 2000, quand Sara Lee veut vendre Champion, la marque pèse environ 500 millions de dollars de ventes par an. C'est un grand nom du sport américain, pas un Nike. Garde ce chiffre en tête pour juger si Champion a vraiment été un « géant »."
+   ],
+   "tableau": {
+    "cols": [
+     "Date",
+     "Événement"
+    ],
+    "rows": [
+     [
+      "1919",
+      "Knickerbocker Knitting Mills"
+     ],
+     [
+      "1922-24",
+      "Champion Knitwear Mills"
+     ],
+     [
+      "1938 / 1952",
+      "Brevets du Reverse Weave"
+     ],
+     [
+      "1989",
+      "Rachat par Sara Lee"
+     ],
+     [
+      "1992",
+      "Dream Team à Barcelone"
+     ]
+    ]
+   },
+   "note": "Deux zones d'ombre : la fourniture à l'armée américaine pendant la guerre (une source dit « l'armée et les académies », une autre « la Navy », rien de précis) et la période d'équipementier de la NBA (1989-1997 ou 1989-2001, selon les sources). Ne cite pas ces deux points au jour près.",
+   "citation": "Avant d'être une marque, Champion était une usine de tricot.",
+   "quiz": [
+    {
+     "q": "Comment s'appelait l'entreprise à sa naissance, en 1919 ?",
+     "options": [
+      "Champion Knitwear Mills",
+      "Knickerbocker Knitting Mills",
+      "Rochester Sportswear"
+     ],
+     "bonne": 1,
+     "ok": "Elle ne devient Champion Knitwear Mills qu'en 1922, avec les frères Bill et Abe Feinbloom.",
+     "ko": "Non : la marque ne s'appelait pas Champion au départ. C'était Knickerbocker Knitting Mills."
+    },
+    {
+     "q": "Qui est le premier client de Champion cité par l'entreprise ?",
+     "options": [
+      "Une académie militaire",
+      "Une équipe de basket pro",
+      "Une marque de skate"
+     ],
+     "bonne": 0,
+     "ok": "La Wentworth Military Academy, dans le Missouri : des cadets en sweaters Champion.",
+     "ko": "Non : ses premiers clients sont des cadets, pas des pros. C'est la Wentworth Military Academy."
+    }
+   ]
+  },
+  {
+   "titre": "Sommet",
+   "accroche": "Un sweat de sport scolaire devient la pièce du moment : Supreme, Vetements, le MoMA. Puis les chiffres.",
+   "versus": [
+    {
+     "src": "ch-boutique-osaka.jpg",
+     "cap": "Japon : une boutique Champion dans un outlet d'Osaka (2023). Photo : Mr.ちゅらさん, CC BY-SA 4.0"
+    },
+    {
+     "src": "ch-boutique-pekin.jpg",
+     "cap": "Chine : une boutique Champion dans un centre commercial de Pékin (2022). Photo : N509FZ, CC BY-SA 4.0"
+    }
+   ],
+   "chiffre": {
+    "v": "+ 40 %",
+    "t": "de croissance des ventes Champion en 2019 (hors ligne Target), pour plus de 1,9 milliard de dollars."
+   },
+   "paras": [
+    "Avant le revival, Champion est déjà partout, et c'est presque l'inverse d'un handicap. Highsnobiety écrit en 2017 que dans les années 90 la marque était « un uniforme du loisir », puis que la sursaturation l'a rendue discrète, devenue une marque culte appréciée pour sa qualité et ses petits prix. Notre lecture : la dilution a fabriqué le terrain cool. Un sweat de base, pas cher, que tout le monde avait déjà.",
+    "Les collaborations font le reste. Supreme brodait son logo sur des sweats Champion vierges avant la première collab officielle, en 2010 selon Highsnobiety (2009 selon StockX). Viennent ensuite BAPE, UNDEFEATED, Wood Wood. Vetements sort une collection d'activewear Champion annoncée le 23 décembre 2016. Et le hoodie Reverse Weave est exposé au MoMA en 2017 dans « Items: Is Fashion Modern? », puis entre dans la collection permanente en 2018.",
+    "Les chiffres suivent. D'après Hanesbrands, le propriétaire, Champion pèse environ 1 milliard de dollars en 2017, 1,36 milliard en 2018, plus de 1,9 milliard en 2019 (+ 40 % en devises constantes). En 2021, les ventes sont 20 % au-dessus de 2019. Le 3 février 2022, Hanes relève sa cible à environ 3,2 milliards de dollars de ventes Champion en 2024. Attention : tous ces chiffres sont hors C9, la ligne de Target, que Hanes sort des comptes de la marque dès 2018-2019.",
+    "La stratégie est double et assumée. Hanes dit en 2019 qu'il vend partout, « de Modell's à Supreme » : le grand public par les distributeurs, la mode par des boutiques propres (quatre magasins américains ouverts en 2018, dont SoHo). Côté Target, la ligne « C9 by Champion » existe depuis 2004 et représente environ 380 millions de dollars par an (estimation d'un analyste) ; Target ne la renouvelle pas et elle s'arrête fin janvier 2020. En mars 2020, C9 passe chez Amazon.",
+    "Le Reverse Weave a plusieurs maisons. Champion Europe était une société privée italienne de Carpi : Hanes la rachète en 2016, annonce le 7 avril, clôture le 30 juin, pour environ 200 millions d'euros. Au Japon, Goldwin était licencié de Champion (licence signée en 1975 selon Goldwin) jusqu'en mars 2016, puis Hanesbrands Japan reprend. Le Japon avait déjà connu un boom vintage dans les années 90 : c'est une partie de la raison pour laquelle on dit que « le Champion japonais est meilleur ».",
+    "Et entre les deux, qui possède Champion ? Depuis la scission de Sara Lee en 2006, Hanesbrands : l'année est reprise d'un résumé de Gear Patrol et nous n'avons pas ouvert de document Hanes qui la confirme. Côté fabrication, les guides de collectionneurs parlent de « Made in USA » dans les années 80, d'États-Unis et de Mexique dans les années 90, puis de Mexique, Salvador et Honduras après. Les dates de bascule ne concordent pas (de 1993 à 1998 selon les guides)."
+   ],
+   "tableau": {
+    "cols": [
+     "Année",
+     "Ventes Champion"
+    ],
+    "rows": [
+     [
+      "2017",
+      "environ 1 Md $"
+     ],
+     [
+      "2018",
+      "1,36 Md $"
+     ],
+     [
+      "2019",
+      "plus de 1,9 Md $"
+     ],
+     [
+      "2021",
+      "+ 20 % vs 2019"
+     ]
+    ]
+   },
+   "note": "Off-White x Champion et Kith x Champion sont souvent cités. Aucune source solide n'a été trouvée : nous ne les affirmons pas. Le pic exact est incertain : Citi estime environ 2,1 milliards de dollars en 2021, mais Hanes ne publie pas de total annuel clair.",
+   "citation": "Le revival a fait monter une marque qui était déjà partout.",
+   "quiz": [
+    {
+     "q": "Que veut dire « hors C9 » dans les chiffres de Hanesbrands ?",
+     "options": [
+      "Sans la ligne vendue chez Target",
+      "Sans les collaborations",
+      "Sans le Japon"
+     ],
+     "bonne": 0,
+     "ok": "C9 by Champion était la ligne exclusive de Target. Hanes la sort des chiffres de la marque dès 2018-2019.",
+     "ko": "Non : C9 est la ligne que Champion faisait pour Target. « Hors C9 » veut dire sans elle."
+    },
+    {
+     "q": "Quel hoodie entre dans la collection permanente du MoMA en 2018 ?",
+     "options": [
+      "Le Reverse Weave",
+      "Le Powerblend",
+      "Le hoodie Supreme x Champion"
+     ],
+     "bonne": 0,
+     "ok": "Le hoodie Reverse Weave, exposé dès 2017 dans « Items: Is Fashion Modern? ».",
+     "ko": "Non : c'est le Reverse Weave qui est entré au MoMA, pas une collab."
+    }
+   ]
+  },
+  {
+   "titre": "Chute",
+   "accroche": "Les ventes reculent de 14 à 26 % par trimestre. Ce n'est pas la qualité qui est la cause la mieux prouvée.",
+   "chiffre": {
+    "v": "− 26 %",
+    "t": "des ventes mondiales de Champion au premier trimestre 2024 (− 35 % aux États-Unis)."
+   },
+   "paras": [
+    "Le déclin est réel et chiffré. Au quatrième trimestre 2022, les ventes de Champion reculent de 18 % (21 % aux États-Unis). Au deuxième trimestre 2023, de 16 % (25 % aux États-Unis). Au premier trimestre 2024, de 26 % (35 % aux États-Unis, 17 % à l'international). Le segment Activewear de Hanes, dont Champion US est la majorité, passe de 1,555 milliard de dollars en 2022 à 1,252 milliard en 2023, avec une marge opérationnelle de 1,6 % contre 9,9 %.",
+    "Cause numéro un, la mieux documentée : une demande américaine faible et des stocks chez les distributeurs. Hanes parle lui-même de faible demande des consommateurs et d'« actions de stock » chez ses clients aux États-Unis. Cause numéro deux, voulue : Hanes réduit volontairement sa distribution de Champion, avec une « segmentation plus disciplinée des produits et des canaux ». Une partie de la baisse est donc un choix.",
+    "Cause numéro trois, la dette du propriétaire. Fin 2022, la dette totale de Hanesbrands est d'environ 3,87 milliards de dollars, soit 4,6 fois son EBITDA, contre 2,6 fois un an plus tôt. Neil Saunders, de GlobalData, écrit que Champion est « probablement la marque que l'entreprise sacrifiera ». La revue stratégique est annoncée le 19 septembre 2023. Autrement dit, une marque est vendue pour payer des dettes, pas seulement parce qu'elle va mal.",
+    "La vente à Authentic Brands Group est annoncée le 5 juin 2024 : 1,2 milliard de dollars de valeur de transaction, jusqu'à 1,5 avec un complément conditionnel. Clôture le 30 septembre 2024. Mais Hanes a encaissé environ 857 millions de dollars à la clôture, puis 31 millions en janvier 2025 : l'écart avec le chiffre d'annonce n'est pas expliqué dans les documents lus. Le Champion japonais est exclu de la vente.",
+    "ABG transforme alors Champion en modèle de licences, comme il l'a fait pour Reebok. Aux États-Unis, AMG gère le cœur de la marque, GearCo l'universitaire, BBC les chaussures, Gildan l'impression. En Europe, Orbico signe en décembre 2024 une licence de 10 ans et rachète les entités légales de Champion Europe. Résultat : le site européen que tu consultes n'appartient plus à Hanes, mais à un licencié.",
+    "Les années 2022-2024 sont déjà un passage à la licence, avant même ABG. En juin 2022, Hanes rachète à Keds la marque Champion pour la chaussure (États-Unis, Porto Rico, Canada) pour 103 millions de dollars. En septembre 2023, il signe avec G-III Apparel Group une licence pluriannuelle pour Champion et C9 Champion en vêtements d'extérieur en Amérique du Nord. En 2024, le business enfants passe lui aussi en modèle de licence. Un nom, plusieurs fabricants."
+   ],
+   "tableau": {
+    "cols": [
+     "Période",
+     "Ventes mondiales"
+    ],
+    "rows": [
+     [
+      "T4 2022",
+      "− 18 %"
+     ],
+     [
+      "T2 2023",
+      "− 16 %"
+     ],
+     [
+      "T4 2023",
+      "− 23 %"
+     ],
+     [
+      "T1 2024",
+      "− 26 %"
+     ]
+    ]
+   },
+   "note": "Aucun chiffre annuel officiel de Champion n'a été retrouvé : seulement des estimations d'analystes (Citi et CNBC donnent des valeurs qui s'écartent de 0,4 milliard). Les causes « fin du hype logo » et « Fear of God Essentials » reviennent souvent dans la presse, mais nous n'avons trouvé aucune source solide qui les relie au déclin de Champion.",
+   "citation": "On ne vend pas une marque parce qu'elle est mauvaise : on la vend parce que le propriétaire a une dette.",
+   "quiz": [
+    {
+     "q": "Quelle cause du déclin est la mieux documentée ?",
+     "options": [
+      "La baisse de qualité du Reverse Weave",
+      "La dette du propriétaire et la demande américaine faible",
+      "Le succès de Fear of God Essentials"
+     ],
+     "bonne": 1,
+     "ok": "Les documents de Hanes parlent de demande faible, de stocks et d'une dette à 4,6 fois l'EBITDA. Aucune source solide ne relie le déclin à la qualité.",
+     "ko": "Non : aucune source solide ne relie le déclin à la qualité ou à Essentials. La mieux documentée, c'est la demande faible plus la dette."
+    },
+    {
+     "q": "Combien Hanesbrands annonce-t-il pour Champion en juin 2024 ?",
+     "options": [
+      "1,2 milliard de dollars",
+      "12 milliards",
+      "320 millions"
+     ],
+     "bonne": 0,
+     "ok": "1,2 milliard annoncé (jusqu'à 1,5 avec complément). L'encaissement observé est plus bas, environ 0,89 milliard en deux fois.",
+     "ko": "Non : 1,2 milliard de dollars annoncé le 5 juin 2024. Les 320 millions, c'est le prix cité pour 1989."
+    }
+   ]
+  },
+  {
+   "titre": "Verdict",
+   "accroche": "« Géant devenu marque pas ouf » : un avis qu'on peut tester, et qui tient à moitié.",
+   "photo": {
+    "src": "ch-nba-jersey.jpg",
+    "cap": "Un maillot des Indiana Pacers, étiquette « Champion + NBA » : l'époque où Champion habillait la ligue (2001 d'après la description du fichier). Photo : Amin Eshaker, CC BY-SA 3.0"
+   },
+   "chiffre": {
+    "v": "≈ 500 M $",
+    "t": "les ventes annuelles de Champion en 2000 : loin du poids d'un Nike."
+   },
+   "paras": [
+    "Reprenons l'avis qu'on entend partout : « Champion est passé d'un géant à une entreprise qui fait des sapes pas ouf du tout ». Il mélange trois choses qu'il faut séparer : la taille, la santé du propriétaire, la qualité. Sur la taille, « géant » est discutable. Champion a été grand par la réputation (NBA, Dream Team, universités), mais faisait environ 500 millions de dollars de ventes en 2000. Son sommet récent est estimé autour de 2 milliards de dollars de ventes nettes (estimations d'analystes), et près de 3 milliards au détail selon ABG, dans plus de 90 pays, la moitié à l'international.",
+    "Sur la qualité, il y a des arguments des deux côtés. Pour la baisse : Gear Patrol (août 2025) a suivi la part de polyester du Reverse Weave standard américain, de 86/14 en 2014 à 82/18 vers 2019, puis annoncé 77/23. La production est aujourd'hui presque entièrement en Asie du Sud-Est (60 articles sur 61 du Reverse Weave du site européen sont étiquetés Vietnam), contre un passé « Made in USA » que les collectionneurs paient plus cher. Mais ce sont des témoignages, aucune mesure indépendante.",
+    "Contre la baisse : la fiche européenne annonce 470 g/m² en 90 % coton, à 85 €. Ce n'est pas un produit fin. ABG relance Target avec 500 pièces, la plupart à moins de 40 $, en août 2025 : il ne considère pas la dilution comme rédhibitoire. Surtout, les ventes baissent d'abord à cause de la demande et du stock, pas à cause de plaintes documentées sur la qualité. Le même logo vit maintenant sur des paliers de prix très éloignés.",
+    "Les paliers, justement : le hoodie Reverse Weave de base à 70 $ aux États-Unis, la ligne « Index & Archives » en 470 g/m² à 110-120 $, un sweat Wacko Maria à 242 $, un zip N.Hoolywood à 350 $, et depuis le 29 septembre 2026 une ligne premium « Champion Pinnacle ». Dans le même temps, Target vend des pièces à moins de 40 $. Le mot « Reverse Weave » recouvre donc plusieurs niveaux, et c'est là que la perception de « sapes pas ouf » trouve son sens.",
+    "Notre conclusion, à étiqueter comme un avis : la baisse des ventes s'explique surtout par la dette de Hanes, par la distribution et par la fin du pic hype. La baisse de qualité perçue est plausible sur le standard américain (composition) et sur la perte du « Made in USA », mais aucune source solide ne la mesure ni ne la relie aux ventes. Champion est une marque moyenne-grande en difficulté, pas une marque morte."
+   ],
+   "tableau": {
+    "cols": [
+     "Ligne",
+     "Prix neuf"
+    ],
+    "rows": [
+     [
+      "Target 2025",
+      "moins de 40 $"
+     ],
+     [
+      "Powerblend US",
+      "50 $ (liste)"
+     ],
+     [
+      "Reverse Weave US",
+      "70 $"
+     ],
+     [
+      "Index & Archives",
+      "110 à 120 $"
+     ],
+     [
+      "Wacko Maria",
+      "242 $"
+     ],
+     [
+      "N.Hoolywood zip",
+      "350 $"
+     ]
+    ]
+   },
+   "note": "Deux incertains. La réputation « le Champion japonais est meilleur » vient de la presse mode, sans mesure. Et on ne sait pas qui exploite le Champion japonais depuis qu'il est sorti du giron de Hanes (2024-2025). Les prix ci-dessus sont ceux du site américain de Champion au 30 novembre 2026, avant remises.",
+   "citation": "Le même logo vaut aujourd'hui 40 $ chez Target et 350 $ chez N.Hoolywood.",
+   "quiz": [
+    {
+     "q": "Que prouve la fiche européenne (470 g/m², 90 % coton) ?",
+     "options": [
+      "Que le Reverse Weave d'aujourd'hui est fin",
+      "Qu'il reste lourd sur le papier",
+      "Qu'il est 100 % coton"
+     ],
+     "bonne": 1,
+     "ok": "470 g/m² (environ 13,9 oz) : lourd. Mais la même appellation couvre plusieurs compositions.",
+     "ko": "Non : 470 g/m² est lourd, et 90 % coton n'est pas 100 %. Le Reverse Weave existe en plusieurs spécifications."
+    },
+    {
+     "q": "Pourquoi « géant » est-il discutable pour Champion ?",
+     "options": [
+      "Champion faisait environ 500 M $ de ventes en 2000",
+      "Champion n'a jamais habillé la NBA",
+      "Champion a disparu"
+     ],
+     "bonne": 0,
+     "ok": "Oui : une grande réputation du sport américain, mais une taille loin de celle de Nike.",
+     "ko": "Non : Champion a bien habillé la NBA et existe toujours. C'est sa taille qui est discutable (environ 500 M $ en 2000)."
+    }
+   ]
+  },
+  {
+   "titre": "Test",
+   "accroche": "Cinq gestes de trente secondes pour juger un sweat, sans l'avoir porté.",
+   "chiffre": {
+    "v": "30 s",
+    "t": "le temps de faire les cinq gestes, en boutique ou sur la photo d'une annonce Vinted."
+   },
+   "paras": [
+    "Geste 1 : lis le poids. Cherche les g/m² ou les oz sur l'étiquette ou la fiche, convertis (oz × 34). Sous 300 g/m², c'est moyen ; à partir de 400, c'est lourd. Si l'annonce Vinted dit seulement « épais » ou « heavyweight », demande la photo de l'étiquette interne : c'est le seul chiffre qui ne ment pas.",
+    "Geste 2 : retourne le vêtement et regarde l'intérieur. Du duvet, c'est un molleton gratté. Des petites boucles régulières, c'est un French terry. Un intérieur très lisse sur un sweat annoncé « heavyweight » n'est pas forcément faux : Champion vend un terry non gratté de 400 g/m². Mais à ce prix, tu dois le savoir avant d'acheter.",
+    "Geste 3 : cherche les inserts de côtes sous les bras, une bande verticale qui va de la manche au bas. Elle est présente sur le Reverse Weave classique, mais absente de certaines versions relax récentes dans leur description. L'absence ne veut donc pas dire faux. Puis regarde les coutures : double piqûre ; une couture plate (flatlock) tient généralement mieux qu'un simple surjet.",
+    "Geste 4 : tends les côtes du poignet et du bas. Elles doivent revenir en place. Des côtes baillantes veulent dire un vêtement fatigué, quel que soit le logo. Si tu peux, passe le doigt à l'intérieur sous l'aisselle : un molleton qui boulochait déjà se voit tout de suite.",
+    "Geste 5 : pour un Champion ancien, regarde l'étiquette. Selon un guide de collectionneurs (NOSTOS), la période la plus recherchée est celle de l'étiquette « double barre » (1980-1993 environ), avec « Made in USA » sur les exemplaires authentiques ; après 1998 la prime de collection baisse. Ces repères viennent de blogs de vendeurs qui se contredisent sur les années, et des reproductions existent : vérifie toujours sur pièces.",
+    "Bonus : le lavage. Pour ne pas abîmer un sweat qui a coûté cher, lave-le à froid et sèche-le à plat. Un conseil de SilverBobbin va dans ce sens : laver à l'eau froide évite le retrait comme le vrillage. Un séchage sans tension accentue le vrillage, on l'a vu au chapitre 4. Et si ton sweat coupé en travers rétrécit, il le fera plutôt en largeur : lave-le en connaissance de cause."
+   ],
+   "etapes": [
+    {
+     "titre": "Le poids",
+     "texte": "g/m² sur l'étiquette. Oz × 34. Sous 300 : moyen. Au-delà de 400 : lourd."
+    },
+    {
+     "titre": "L'intérieur",
+     "texte": "Duvet : molleton gratté. Boucles : French terry. Lisse : interlock ou terry non gratté."
+    },
+    {
+     "titre": "Les côtés",
+     "texte": "Bandes de côtes verticales sous les bras : Reverse Weave classique (pas toujours présentes)."
+    },
+    {
+     "titre": "Les côtes",
+     "texte": "Poignets et bas qui reviennent en place. Baillants : usé."
+    },
+    {
+     "titre": "L'étiquette",
+     "texte": "Double barre et Made in USA : le repère des collectionneurs. Contrefaçons possibles."
+    }
+   ],
+   "note": "Ces gestes sont en grande partie déduits des brevets et de guides de revendeurs. Aucun n'est un test de laboratoire. Les dates d'étiquettes se contredisent d'un guide à l'autre.",
+   "citation": "Le poids se lit, l'intérieur se voit, la construction se touche.",
+   "quiz": [
+    {
+     "q": "Annonce Vinted : « Reverse Weave, 12 oz ». Combien de g/m² t'attends-tu à lire sur l'étiquette ?",
+     "options": [
+      "Environ 407",
+      "Environ 120",
+      "Environ 700"
+     ],
+     "bonne": 0,
+     "ok": "12 × 33,9 = 407 g/m².",
+     "ko": "Non : multiplie par 34. 12 oz font environ 407 g/m²."
+    },
+    {
+     "q": "L'annonce ne montre pas d'inserts latéraux. Le sweat est faux ?",
+     "options": [
+      "Pas forcément : certaines versions relax récentes n'en ont pas",
+      "Oui, forcément",
+      "Oui, si la couleur est grise"
+     ],
+     "bonne": 0,
+     "ok": "Oui : l'absence d'inserts n'est pas une preuve. Cherche l'étiquette et le poids.",
+     "ko": "Non : certaines versions récentes, dites relax, n'en mentionnent pas. Un seul indice ne suffit jamais."
+    }
+   ]
+  },
+  {
+   "titre": "Prix",
+   "accroche": "Le même logo à 30 $ et à 350 $. Où se situe le vrai prix d'un sweat ?",
+   "chiffre": {
+    "v": "85 €",
+    "t": "le hoodie Reverse Weave de 470 g/m² sur le site de Champion Europe, 59,50 € en promo sur certains coloris."
+   },
+   "paras": [
+    "Prix neufs relevés le 30 novembre 2026. Sur le site européen : hoodie Reverse Weave 85 € (470 g/m², 90 % coton, 10 % polyester, fabriqué au Vietnam), crewneck 75 €, T-shirt « heavyweight » de 250 g/m² à 24,50 €. Sur le site américain : hoodie Reverse Weave de base à 70 $, ligne « Index & Archives » à 110-120 $, Powerblend à 50 $ en prix de liste (30 $ en promo). La fiche du hoodie de base américain ne donne pas son poids.",
+    "Le piège du nom. « Reverse Weave » recouvre au moins quatre niveaux : 400 g/m² en 82/18 ou 74/26, 470 g/m² en 90/10, les versions Japon de 11,5 oz (hoodie) à 9,4 oz (T-shirt), et la capsule Brooks Brothers x Champion lancée le 6 octobre 2026 au Japon, des sweats annoncés « Made in USA » en molleton américain de 12,5 oz. Lis la fiche, pas le nom.",
+    "Pour l'occasion, la seule fourchette trouvée est américaine, tirée d'un blog d'un éditeur d'application de revente (ventes Grailed 2024-2025, mis à jour le 20 octobre 2026) : étiquette blanche USA à simple point en excellent état 110 à 160 $ ; étiquette rouge USA 55 à 85 $ ; étiquette rouge Honduras 30 à 55 $ ; Champion moderne d'après 2000 15 à 35 $ ; maillot de grande université 150 à 350 $. C'est un constat de blog, source unique, méthode inconnue : pas une cote. Les prix européens (Vinted, Vestiaire, eBay) n'ont pas pu être relevés : ces sites ont bloqué la lecture.",
+    "Au Japon, ZOZO affiche des T-shirts Reverse Weave en French terry de 10 oz à 9 350 ¥ et des jerseys de 9,4 oz à 7 590 ¥. La capsule Brooks Brothers x Champion, exclusivité japonaise, affiche une chemise à 28 600 ¥ et un hoodie femme à 44 000 ¥. Si tu veux une vraie comparaison, relève les poids sur l'étiquette dans la boutique, pas les prix : tu verras tout de suite ce que le mot « Reverse Weave » recouvre.",
+    "Notre règle pour la suite : avant d'acheter, pèse la fiche, pas le logo. Poids en g/m², composition, origine, construction des côtés. Un sweat à 85 € de 470 g/m² dit plus qu'un sweat à 70 $ sans poids. Et si tu veux filmer ça, tu as maintenant les mots, les chiffres et les tests : colonnes, rangs, grammage, cut and sew, loopwheel, et un brevet de 1938."
+   ],
+   "tableau": {
+    "cols": [
+     "Occasion (blog, US)",
+     "Fourchette"
+    ],
+    "rows": [
+     [
+      "Blanche USA, simple point",
+      "110 à 160 $"
+     ],
+     [
+      "Rouge USA",
+      "55 à 85 $"
+     ],
+     [
+      "Rouge Honduras",
+      "30 à 55 $"
+     ],
+     [
+      "Champion après 2000",
+      "15 à 35 $"
+     ],
+     [
+      "Université « tier 1 »",
+      "150 à 350 $"
+     ]
+    ]
+   },
+   "note": "Ces fourchettes viennent d'un seul blog américain, sans méthode publiée. Aucun prix européen daté n'a pu être relevé : avant de filmer, relève toi-même 10 annonces vendues (Vestiaire et eBay affichent les ventes, Vinted non).",
+   "citation": "Avant d'acheter : pèse la fiche, pas le logo.",
+   "quiz": [
+    {
+     "q": "Quelle fourchette trouve-t-on pour un Champion étiquette blanche USA en bon état (Grailed, 2024-2025) ?",
+     "options": [
+      "110 à 160 $",
+      "10 à 20 $",
+      "500 à 800 $"
+     ],
+     "bonne": 0,
+     "ok": "Un constat de blog, source unique : ce n'est pas une cote.",
+     "ko": "Non : 110 à 160 $, d'après un blog. Les 500 à 800 $ sont pour des collabs Supreme."
+    },
+    {
+     "q": "Avant d'acheter, qu'est-ce que tu lis en premier ?",
+     "options": [
+      "La fiche : g/m² et composition",
+      "Le logo",
+      "La couleur"
+     ],
+     "bonne": 0,
+     "ok": "Oui : le poids et la composition disent ce que tu paies.",
+     "ko": "Non : un logo ne dit rien du poids ni de la composition. Commence par la fiche."
+    }
+   ]
+  }
+ ],
+ "credits_titre": "Sources : brevets américains 2 126 186 (1938) et 2 613 360 (1952) ; Champion (page Heritage et fiches Europe et États-Unis, 30/11/2026) ; Cotton Incorporated (retrait et vrillage des tricots) ; Textile World ; Heddels ; Gear Patrol (août 2025) ; Highsnobiety (2017) ; Hanesbrands (résultats 2022-2024, 10-K) et communiqués d'Authentic Brands Group ; CNBC, WWD, Glossy, Retail Dive. Détails, contradictions et incertains : recherche-a.md et recherche-b.md sur https://github.com/damienrsl/cours-hoodies. Tous les cours : https://damienrsl.github.io/cours-vetement/",
+ "credits": []
+}
