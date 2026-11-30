@@ -74,9 +74,9 @@
     {
      "q": "Que veut dire « wale », la colonne de mailles ?",
      "options": [
-      "Une rangée de mailles dans la largeur",
+      "Le fil de trame",
       "Les mailles empilées dans la longueur du tissu",
-      "Le fil de trame"
+      "Une rangée de mailles dans la largeur"
      ],
      "bonne": 1,
      "ok": "La colonne (wale) monte dans la longueur. Une rangée dans l'autre sens s'appelle un rang (course).",
@@ -142,22 +142,22 @@
     {
      "q": "Tu retournes un hoodie : l'intérieur est couvert de petites boucles régulières, non coupées. C'est…",
      "options": [
+      "Un interlock",
       "Un molleton gratté",
-      "Un French terry",
-      "Un interlock"
+      "Un French terry"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "Un French terry : ses boucles restent fermées. Si elles avaient été grattées, tu verrais du duvet.",
      "ko": "Non : des boucles non coupées, c'est le French terry. Le molleton gratté a un duvet."
     },
     {
      "q": "Quel tricot est le plus utilisé aux poignets et au bas d'un sweat ?",
      "options": [
+      "L'interlock",
       "Le jersey",
-      "Les côtes",
-      "L'interlock"
+      "Les côtes"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "Les côtes : très élastiques, elles reviennent en place.",
      "ko": "Non : ce sont les côtes, parce qu'elles reviennent en place après étirement."
     },
@@ -165,10 +165,10 @@
      "q": "Vrai ou faux : « 100 % coton » garantit un sweat de bonne qualité.",
      "options": [
       "Vrai",
-      "Faux : c'est une information, pas une garantie"
+      "Faux"
      ],
      "bonne": 1,
-     "ok": "Faux. La composition dit ce qu'il y a dedans, pas comment c'est tricoté ni à quel poids.",
+     "ok": "Faux : c'est une information, pas une garantie. La composition dit ce qu'il y a dedans, pas comment c'est tricoté ni à quel poids.",
      "ko": "Faux : un 100 % coton peut être léger et mal fini. Regarde aussi le poids."
     }
    ]
@@ -229,22 +229,22 @@
     {
      "q": "12 oz/yd², ça fait environ combien de g/m² ?",
      "options": [
-      "400",
       "120",
+      "400",
       "800"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "12 × 33,9 = 407 g/m².",
      "ko": "Non : multiplie par 33,9. 12 oz font environ 407 g/m²."
     },
     {
      "q": "Avec le même fil, une maille plus courte donne un tricot…",
      "options": [
-      "Plus lourd et plus stable",
+      "Au même poids",
       "Plus léger et plus large",
-      "Au même poids"
+      "Plus lourd et plus stable"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "Plus dense : plus de fil au mètre carré, donc plus lourd et plus stable.",
      "ko": "Non : une maille plus courte serre le tissu, donc plus de fil au mètre carré."
     }
@@ -298,22 +298,22 @@
     {
      "q": "Un sweat classique, aux colonnes verticales, rétrécit surtout…",
      "options": [
-      "En longueur",
       "En largeur",
-      "Jamais"
+      "Jamais",
+      "En longueur"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "En longueur : les colonnes sont verticales, et c'est dans leur sens que le tissu se raccourcit.",
      "ko": "Non : c'est le sens des colonnes qui raccourcit. Dans un sweat classique, c'est la longueur."
     },
     {
      "q": "Le vrillage (torque), c'est…",
      "options": [
-      "Une couture de côté qui tourne après lavage",
       "Un défaut de teinture",
-      "Un retrait en largeur"
+      "Un retrait en largeur",
+      "Une couture de côté qui tourne après lavage"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "Oui : les colonnes s'enroulent en spirale et la couture de côté se décale.",
      "ko": "Non : le vrillage, c'est la spirale des colonnes. On le voit à une couture de côté qui tourne."
     }
@@ -359,8 +359,8 @@
      "q": "Pourquoi les inserts latéraux en côtes ?",
      "options": [
       "Compenser le retrait en largeur",
-      "Rendre le tissu plus épais",
-      "Cacher une couture"
+      "Cacher une couture",
+      "Rendre le tissu plus épais"
      ],
      "bonne": 0,
      "ok": "Oui : une fois les colonnes à l'horizontale, c'est la largeur qui rétrécit. Les inserts, à colonnes verticales, absorbent ça.",
@@ -369,9 +369,9 @@
     {
      "q": "Quelle date est prouvée par un brevet ?",
      "options": [
-      "1934",
+      "1969",
       "1938",
-      "1969"
+      "1934"
      ],
      "bonne": 1,
      "ok": "Le 9 août 1938 (brevet US 2 126 186). 1934 est une date revendiquée par la marque, sans brevet retrouvé.",
@@ -434,11 +434,11 @@
     {
      "q": "Qu'est-ce qui règle le poids d'un tricot ?",
      "options": [
-      "Le sens de coupe du patron",
       "Le fil, la jauge, la longueur de maille et le brossage",
+      "Le sens de coupe du patron",
       "La couleur"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "Oui : tout se joue à la machine, avant la coupe.",
      "ko": "Non : le sens de coupe est un choix de patron. Le poids se règle au fil, à la jauge, à la maille et au brossage."
     }
@@ -493,8 +493,8 @@
      "q": "Pourquoi un loopwheel est-il si cher ?",
      "options": [
       "Il se tricote très lentement, environ 1 m par heure",
-      "Il est teint à la main",
-      "Il vient forcément du Japon"
+      "Il vient forcément du Japon",
+      "Il est teint à la main"
      ],
      "bonne": 0,
      "ok": "Oui : 24 tours par minute et un millier d'aiguilles. Merz, en Allemagne, en fait aussi.",
@@ -582,11 +582,11 @@
     {
      "q": "Qui est le premier client de Champion cité par l'entreprise ?",
      "options": [
-      "Une académie militaire",
       "Une équipe de basket pro",
-      "Une marque de skate"
+      "Une marque de skate",
+      "Une académie militaire"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "La Wentworth Military Academy, dans le Missouri : des cadets en sweaters Champion.",
      "ko": "Non : ses premiers clients sont des cadets, pas des pros. C'est la Wentworth Military Academy."
     }
@@ -647,11 +647,11 @@
     {
      "q": "Que veut dire « hors C9 » dans les chiffres de Hanesbrands ?",
      "options": [
-      "Sans la ligne vendue chez Target",
+      "Sans le Japon",
       "Sans les collaborations",
-      "Sans le Japon"
+      "Sans la ligne vendue chez Target"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "C9 by Champion était la ligne exclusive de Target. Hanes la sort des chiffres de la marque dès 2018-2019.",
      "ko": "Non : C9 est la ligne que Champion faisait pour Target. « Hors C9 » veut dire sans elle."
     },
@@ -724,11 +724,11 @@
     {
      "q": "Combien Hanesbrands annonce-t-il pour Champion en juin 2024 ?",
      "options": [
+      "320 millions",
       "1,2 milliard de dollars",
-      "12 milliards",
-      "320 millions"
+      "12 milliards"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "1,2 milliard annoncé (jusqu'à 1,5 avec complément). L'encaissement observé est plus bas, environ 0,89 milliard en deux fois.",
      "ko": "Non : 1,2 milliard de dollars annoncé le 5 juin 2024. Les 320 millions, c'est le prix cité pour 1989."
     }
@@ -791,21 +791,21 @@
      "q": "Que prouve la fiche européenne (470 g/m², 90 % coton) ?",
      "options": [
       "Que le Reverse Weave d'aujourd'hui est fin",
-      "Qu'il reste lourd sur le papier",
-      "Qu'il est 100 % coton"
+      "Qu'il est 100 % coton",
+      "Qu'il reste lourd sur le papier"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "470 g/m² (environ 13,9 oz) : lourd. Mais la même appellation couvre plusieurs compositions.",
      "ko": "Non : 470 g/m² est lourd, et 90 % coton n'est pas 100 %. Le Reverse Weave existe en plusieurs spécifications."
     },
     {
      "q": "Pourquoi « géant » est-il discutable pour Champion ?",
      "options": [
-      "Champion faisait environ 500 M $ de ventes en 2000",
       "Champion n'a jamais habillé la NBA",
-      "Champion a disparu"
+      "Champion a disparu",
+      "Champion faisait environ 500 M $ de ventes en 2000"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "Oui : une grande réputation du sport américain, mais une taille loin de celle de Nike.",
      "ko": "Non : Champion a bien habillé la NBA et existe toujours. C'est sa taille qui est discutable (environ 500 M $ en 2000)."
     }
@@ -855,8 +855,8 @@
      "q": "Annonce Vinted : « Reverse Weave, 12 oz ». Combien de g/m² t'attends-tu à lire sur l'étiquette ?",
      "options": [
       "Environ 407",
-      "Environ 120",
-      "Environ 700"
+      "Environ 700",
+      "Environ 120"
      ],
      "bonne": 0,
      "ok": "12 × 33,9 = 407 g/m².",
@@ -865,11 +865,11 @@
     {
      "q": "L'annonce ne montre pas d'inserts latéraux. Le sweat est faux ?",
      "options": [
-      "Pas forcément : certaines versions relax récentes n'en ont pas",
+      "Oui, si la couleur est grise",
       "Oui, forcément",
-      "Oui, si la couleur est grise"
+      "Pas forcément : certaines versions relax récentes n'en ont pas"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "Oui : l'absence d'inserts n'est pas une preuve. Cherche l'étiquette et le poids.",
      "ko": "Non : certaines versions récentes, dites relax, n'en mentionnent pas. Un seul indice ne suffit jamais."
     }
@@ -945,6 +945,7 @@
    ]
   }
  ],
- "credits_titre": "Sources : brevets américains 2 126 186 (1938) et 2 613 360 (1952) ; Champion (page Heritage et fiches Europe et États-Unis, 30/11/2026) ; Cotton Incorporated (retrait et vrillage des tricots) ; Textile World ; Heddels ; Gear Patrol (août 2025) ; Highsnobiety (2017) ; Hanesbrands (résultats 2022-2024, 10-K) et communiqués d'Authentic Brands Group ; CNBC, WWD, Glossy, Retail Dive. Détails, contradictions et incertains : recherche-a.md et recherche-b.md sur https://github.com/damienrsl/cours-hoodies. Tous les cours : https://damienrsl.github.io/cours-vetement/",
- "credits": []
+ "credits_titre": "Sources : brevets américains 2 126 186 (1938) et 2 613 360 (1952) ; Champion (page Heritage et fiches Europe et États-Unis, 30/11/2026) ; Cotton Incorporated (retrait et vrillage des tricots) ; Textile World ; Heddels ; Gear Patrol (août 2025) ; Highsnobiety (2017) ; Hanesbrands (résultats 2022-2024, 10-K) et communiqués d'Authentic Brands Group ; CNBC, WWD, Glossy, Retail Dive. Détails, contradictions et incertains : recherche-a.md et recherche-b.md sur <a href=\"https://github.com/damienrsl/cours-hoodies/blob/main/recherche-b.md\">GitHub</a>. Retour au <a href=\"https://damienrsl.github.io/cours-vetement/\">hub des cours</a>.",
+ "credits": [],
+ "_melange": true
 }
